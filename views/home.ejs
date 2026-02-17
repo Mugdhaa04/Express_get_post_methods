@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Form</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h2>Add Product</h2>
+
+<form action="/saveform" method="POST" class="form-box">
+
+    <input type="text" name="name" placeholder="Product Name" required>
+    <input type="text" name="brand" placeholder="Brand">
+    <input type="number" name="price" placeholder="Price">
+    <input type="number" name="discount" placeholder="Discount %">
+    <input type="text" name="category" placeholder="Category">
+    <input type="number" name="stock" placeholder="Stock Quantity">
+    <input type="text" name="color" placeholder="Color">
+    <input type="text" name="size" placeholder="Size">
+    <input type="text" name="weight" placeholder="Weight">
+    <input type="text" name="material" placeholder="Material">
+    <input type="text" name="warranty" placeholder="Warranty">
+    <input type="text" name="rating" placeholder="Rating">
+    <input type="text" name="supplier" placeholder="Supplier Name">
+    <input type="date" name="manufactureDate">
+    <textarea name="description" placeholder="Product Description"></textarea>
+
+    <button type="submit">Submit Product</button>
+
+</form>
+
+<hr>
+
+<h3>Submit using GET method</h3>
+
+<form action="/saveform" method="GET" class="form-box">
+
+    <input type="text" name="name" placeholder="Product Name">
+    <input type="text" name="brand" placeholder="Brand">
+    <input type="number" name="price" placeholder="Price">
+    <button type="submit">Submit (GET)</button>
+
+</form>
+
+</body>
+</html>
